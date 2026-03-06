@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FlowForest</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <h1>🌳 FlowForest</h1>
+
+  <section class="category">
+    <h2>🌱 Croissance</h2>
+    <input id="growthInput" placeholder="Ajouter une action" />
+    <button onclick="addAction('growth')">Ajouter</button>
+    <ul id="growthList"></ul>
+  </section>
+
+  <section class="category">
+    <h2>🌸 Découverte</h2>
+    <input id="discoveryInput" placeholder="Ajouter une action" />
+    <button onclick="addAction('discovery')">Ajouter</button>
+    <ul id="discoveryList"></ul>
+  </section>
+
+  <section class="category">
+    <h2>🌿 Libération</h2>
+    <input id="libInput" placeholder="Ajouter une action" />
+    <button onclick="addAction('lib')">Ajouter</button>
+    <ul id="libList"></ul>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
